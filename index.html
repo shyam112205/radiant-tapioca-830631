@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Rathod Architects – Premium architectural and structural design studio in Raipur. Residential and commercial building design experts.">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <title>ARCHITECT | Studio</title>
+    <!-- Google Fonts for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+</head>
+
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="logo-container">
+            <h1 class="logo-text">RATHOD ARCHITECTS</h1>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        <nav class="navbar">
+            <a href="index.html" class="brand">RATHOD ARCHITECTS</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <!-- <li><a href="#studio">Studio</a></li> -->
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section id="home" class="hero">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-content">
+                <h2 class="hero-title">SHAPING<br>TOMORROW
+                </h2>
+                <p class="hero-subtitle">Visionary architecture for the modern world. Crafting spaces that inspire and
+                    endure.</p>
+                <button class="cta-button" data-target="#projects">Explore Works</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+                    alt="Modern Architecture Building">
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h3 class="section-title">Selected Works</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="carousel">
+                        <div class="carousel-images">
+                            <!-- PROJECT 1 IMAGES: Add multiple <img> tags here -->
+                            <img src="images/Project 1 Image 1.jpg" alt="Project 1 Image 1">
+                            <img src="images/Project 1 Image 2.jpg" alt="Project 1 Image 2">
+                        </div>
+                        <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="project-info">
+                        <h4>ELEVATION DESIGN</h4>
+                        <p>Residence at Amarkantak</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="carousel">
+                        <div class="carousel-images">
+                            <!-- PROJECT 2 IMAGES: Add multiple <img> tags here -->
+                            <img src="images/project 2 image 1.jpg" alt="Project 2 Image 1">
+                            <img src="images/project 2 image 2.jpg" alt="Project 2 Image 2">
+                            <img src="images/project 2 image 3.jpg" alt="Project 2 Image 3">
+                            <img src="images/project 2 image 4.jpg" alt="Project 2 Image 4">
+                            <img src="images/project 2 image 5.jpg" alt="Project 2 Image 5">
+                            <img src="images/project 2 image 6.jpg" alt="Project 2 Image 6">
+
+                        </div>
+                        <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="project-info">
+                        <h4>COMMERCIAL BUILDING AT BHANPURI, RAIPUR</h4>
+                        <p>Shri Kutch Gujar Kshtriya Samaj Building Design</p>
+                    </div>
+                </div>
+            </div>
+            <div class="see-more-wrapper">
+                <a href="projects.html" class="cta-button see-more-btn">See More Works <i
+                        class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h3 class="section-title">Get In Touch</h3>
+            <div class="contact-container">
+                <div class="contact-image">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop"
+                        alt="Architect Office">
+                </div>
+                <div class="contact-info">
+                    <h4>Rathod Architect</h4>
+                    <p class="contact-desc">Ready to start your next visionary project? Reach out to us or visit our
+                        studio.</p>
+
+                    <div class="team-highlight">
+                        <div class="team-member">
+                            <span class="role"><i class="fas fa-pencil-ruler"></i> Principal Architect</span>
+                            <span class="name">NIKHIL RATHOD</span>
+                            <span class="qualification">B.Arch (Architect)</span>
+                        </div>
+                        <div class="team-member">
+                            <span class="role"><i class="fas fa-hard-hat"></i> Structural Engineer</span>
+                            <span class="name">KAUSHAL RATHOD</span>
+                            <span class="qualification">M.Tech (STRUCT . ENG)</span>
+                        </div>
+                    </div>
+
+                    <ul class="contact-details">
+                        <li><a href="https://maps.app.goo.gl/H4WqZMyfAaYkxJBr9" target="_blank"><i
+                                    class="fas fa-map-marker-alt"></i> Rathod Architects Engineers Consultants</a></li>
+                        <li><a href="tel:[YOUR_PHONE_NUMBER]"><i class="fas fa-phone-alt"></i>+91 8109634521 </a></li>
+                        <li><a href="mailto:[YOUR_EMAIL_HERE]"><i class="fas fa-envelope"></i>
+                                rathodarchitects@gmail.com</a></li>
+                        <!-- <li><a href="[YOUR_WEBSITE_LINK_HERE]" target="_blank"><i class="fas fa-globe"></i>
+                                [Your Website URL Here]</a></li> -->
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="https://wa.me/15551234567" target="_blank" class="social-icon whatsapp"><i
+                                class="fab fa-whatsapp"></i> WhatsApp</a>
+                        <a href="https://www.instagram.com/rathod_architects?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                            target="_blank" class="social-icon instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="https://l.instagram.com/?u=https%3A%2F%2Fwww.linkedin.com%2Fin%2Far-nikhil-rathod-45a132174%3Ffbclid%3DPAZXh0bgNhZW0CMTEAAaYWV7tsDNLx9cQyoLkbC0wcpNJo4qRl1UsO9y8XJrh4J1wyV76G84MT6sY_aem_9edRPd22dCsE4gg-rhxaDA%26utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio&e=AT7SA_80HnRlHVYd8xgqag0BhvYrifkEmGD_BoE97ZqUr_QYDDLb_zzHBsjAeBxwh_lLMIXEqF62NBdmnNu8rxBLlearE2OIP22X-W56pA"
+                            target="_blank" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
